@@ -7,30 +7,32 @@ document.getElementById("printButton").addEventListener("click", () => {
     const row = data[currentIndex].map((s) => (s == null ? "" : s));
 
     const fields = [
-        ["Vstop", row[3] || "—"],
-        ["Gospod usmili se", row[4] || "—"],
-        ["Slava", row[5] || "—"],
-        ["Psalm", row[6] || "—"],
-        ["Aleluja oz. vrstica", row[7] || "—"],
-        ["Vera", row[8] || "—"],
-        ["Darovanje", row[9] || "—"],
-        ["Svet", row[10] || "—"],
-        ["Odpev po povzdigovanju", row[11] || "—"],
-        ["Očenaš", row[12] || "—"],
-        ["Jagnje božje", row[13] || "—"],
+        ["Blagoslovna", row[3] || "—"],
+        ["Vstop", row[4] || "—"],
+        ["Gospod usmili se", row[5] || "—"],
+        ["Slava", row[6] || "—"],
+        ["Psalm", row[7] || "—"],
+        ["Aleluja oz. vrstica", row[8] || "—"],
+        ["Vera", row[9] || "—"],
+        ["Darovanje", row[10] || "—"],
+        ["Svet", row[11] || "—"],
+        ["Odpev po povzdigovanju", row[12] || "—"],
+        ["Očenaš", row[13] || "—"],
+        ["Jagnje božje", row[14] || "—"],
         [
             "Obhajilo 1",
-            row[14]
-                ? row[14].length <= 1
-                    ? row[14]
+            row[15]
+                ? row[15].length <= 1
+                    ? row[15]
                     : [
-                          { text: "Najprej nekoliko tišine ali preludija, da se glavnina ljudi obhaja, nato:", style: "small" },
-                          `${row[14]}`,
-                      ]
+                        { text: "Najprej nekoliko tišine ali preludija, da se glavnina ljudi obhaja, nato:", style: "small" },
+                        `${row[15]}`,
+                    ]
                 : "—",
         ],
-        ["Obhajilo 2", row[15] || "—"],
-        ["Zaključek", row[16] || "—"],
+        ["Obhajilo 2", row[16] || "—"],
+        ["Po obhajilu", row[17] || "—"],
+        ["Zaključek", row[18] || "—"],
     ];
 
     const docDefinition = {
@@ -52,6 +54,24 @@ document.getElementById("printButton").addEventListener("click", () => {
                     // vLineColor: () => "#000000",
                 },
             },
+            {
+                text: `
+                Kratice:
+                    SG - Slavimo Gospoda 1990
+                    SG II: Slavimo Gospoda 2026
+                    HG - Hvalimo Gospoda 1979
+                    VZG I - Vsi zapojmo Gospodu I.
+                    VZG II - Vsi zapojmo Gospodu II.
+                    M1 - Maše 1
+                    R1 - Razno 1
+                    MG - Marjan Grdadolnik: Psalmi, očitanja 2022
+                    KVA, KVB, KVC - Katarina Vidmar zbirke spevov za leto A, B, C.
+                    VŠ - p. Vendelin Špendov: Spevi med berili 1885.
+                    STD - Sprejmi ta dar 2009
+                    JT - Jože Trošt: Psalmi z odpevom
+                    JT4 - Spevi med berili 2004
+                `, style: "smaller"
+            },
         ],
         styles: {
             header: {
@@ -66,6 +86,10 @@ document.getElementById("printButton").addEventListener("click", () => {
             small: {
                 margin: [0, 0, 0, 2],
                 fontSize: 10.5,
+            },
+            smaller: {
+                margin: [0, 0, 0, 2],
+                fontSize: 8,
             },
         },
         defaultStyle: {

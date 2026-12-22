@@ -77,27 +77,29 @@ function displayContent() {
     }
 
     const tableRows = [
-        ["Vstop", row[3]],
-        ["Gospod usmili se", row[4]],
-        ["Slava", row[5]],
-        ["Psalm", row[6]],
-        ["Aleluja oz. vrstica", row[7]],
-        ["Vera", row[8]],
-        ["Darovanje", row[9]],
-        ["Svet", row[10]],
-        ["Odpev po povzdigovanju", row[11]],
-        ["Očenaš", row[12]],
-        ["Jagnje božje", row[13]],
+        ["Blagoslovna", row[3]],
+        ["Vstop", row[4]],
+        ["Gospod usmili se", row[5]],
+        ["Slava", row[6]],
+        ["Psalm", row[7]],
+        ["Aleluja oz. vrstica", row[8]],
+        ["Vera", row[9]],
+        ["Darovanje", row[10]],
+        ["Svet", row[11]],
+        ["Odpev po povzdigovanju", row[12]],
+        ["Očenaš", row[13]],
+        ["Jagnje božje", row[14]],
         [
             "Obhajilo 1",
-            row[14] // if no data show "-", if there is actual data, show explanatory text
-                ? row[14].length <= 1
-                    ? row[14]
-                    : `Najprej nekoliko tišine ali preludija, da se glavnina ljudi obhaja, nato: ${row[14]}`
+            row[15] // if no data show "-", if there is actual data, show explanatory text
+                ? row[15].length <= 1
+                    ? row[15]
+                    : `Najprej nekoliko tišine ali preludija, da se glavnina ljudi obhaja, nato: ${row[15]}`
                 : "—",
         ],
-        ["Obhajilo 2", row[15]],
-        ["Zaključek", row[16]],
+        ["Obhajilo 2", row[16]],
+        ["Po obhajilu", row[17]],
+        ["Zaključek", row[18]],
     ];
 
     contentDiv.innerHTML = `
