@@ -56,7 +56,6 @@ document.getElementById("printButton").addEventListener("click", () => {
             },
             {
                 text: `
-                Kratice:
                     SG - Slavimo Gospoda 1990
                     SG II: Slavimo Gospoda 2026
                     HG - Hvalimo Gospoda 1979
@@ -70,7 +69,7 @@ document.getElementById("printButton").addEventListener("click", () => {
                     STD - Sprejmi ta dar 2009
                     JT - Jože Trošt: Psalmi z odpevom
                     JT4 - Spevi med berili 2004
-                `, style: "smaller"
+                `, style: "small"
             },
         ],
         styles: {
@@ -86,10 +85,6 @@ document.getElementById("printButton").addEventListener("click", () => {
             small: {
                 margin: [0, 0, 0, 2],
                 fontSize: 10.5,
-            },
-            smaller: {
-                margin: [0, 0, 0, 2],
-                fontSize: 8,
             },
         },
         defaultStyle: {
