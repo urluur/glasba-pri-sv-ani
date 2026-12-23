@@ -40,6 +40,7 @@ document.getElementById("printButton").addEventListener("click", () => {
             { text: `Program pesmi za ${row[0]}`, style: "header" },
             { text: `Naslov: ${row[1] || "—"}`, style: "subheader" },
             { text: `Orgle: ${row[2] || "—"}`, style: "subheader" },
+            // { text: `Blagoslovna: ${row[3] || "—"}`, style: "subheader" },
             {
                 table: {
                     headerRows: 1,
@@ -54,21 +55,28 @@ document.getElementById("printButton").addEventListener("click", () => {
                     // vLineColor: () => "#000000",
                 },
             },
+
+            // {
+            //     text: `
+            //         SG - Slavimo Gospoda 1990
+            //         SG II: Slavimo Gospoda 2026
+            //         HG - Hvalimo Gospoda 1979
+            //         VZG I - Vsi zapojmo Gospodu I.
+            //         VZG II - Vsi zapojmo Gospodu II.
+            //         M1 - Maše 1
+            //         R1 - Razno 1
+            //         MG - Marjan Grdadolnik: Psalmi, očitanja 2022
+            //         KVA, KVB, KVC - Katarina Vidmar zbirke spevov za leto A, B, C.
+            //         VŠ - p. Vendelin Špendov: Spevi med berili 1885.
+            //         STD - Sprejmi ta dar 2009
+            //         JT - Jože Trošt: Psalmi z odpevom
+            //         JT4 - Spevi med berili 2004
+            //     `, style: "small"
+            // },
+
             {
                 text: `
-                    SG - Slavimo Gospoda 1990
-                    SG II: Slavimo Gospoda 2026
-                    HG - Hvalimo Gospoda 1979
-                    VZG I - Vsi zapojmo Gospodu I.
-                    VZG II - Vsi zapojmo Gospodu II.
-                    M1 - Maše 1
-                    R1 - Razno 1
-                    MG - Marjan Grdadolnik: Psalmi, očitanja 2022
-                    KVA, KVB, KVC - Katarina Vidmar zbirke spevov za leto A, B, C.
-                    VŠ - p. Vendelin Špendov: Spevi med berili 1885.
-                    STD - Sprejmi ta dar 2009
-                    JT - Jože Trošt: Psalmi z odpevom
-                    JT4 - Spevi med berili 2004
+                    Kratice: SG - Slavimo Gospoda 1990 // SG II: Slavimo Gospoda 2026 // HG - Hvalimo Gospoda 1979 // VZG I - Vsi zapoimo Gospodu I. // VZG II - Vsi zapojmo Gospodu II. // M1 - Maše 1// R1 - Razno 1// MG - Marjan Grdadolnik: Psalmi, očitanja 2022 // KVA, KVB, KVC - Katarina Vidmar zbirke spevov za leto A, B, C. // VŠ - p. Vendelin Spendov: Spevi med berili 1885. // STD - Sprejmi ta dar 2009 // JT - Joże Trost: Psalmi z odpevom // JT4 - Spevi med berili 2004
                 `, style: "small"
             },
         ],
